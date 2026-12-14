@@ -43,3 +43,30 @@ plt.show()
 - **Python is a core, cross-functional skill**, ranking in the top two across all three roles—most prominently for **Data Scientists (70%)** and **Data Engineers (61%)**, while also appearing in **36%** of **Data Analyst** postings.
 - **SQL leads demand for Data Analysts (52%) and Data Engineers (68%)**, appearing in over half of job postings for both roles, while ranking second for **Data Scientists (48%)**.
 - **Specialized toolkits separate the roles**: **Data Engineers** rely heavily on big data and cloud technologies (**Spark at 38%, AWS at 37%, Azure at 36%**), whereas **Data Analysts** focus on business intelligence and spreadsheet tools (**Excel at 35%, Tableau at 27%, Power BI at 21%**), and **Data Scientists** lean toward statistical programming (**R at 33%**).
+
+ ## 2. How are in-demand skills trending for Data Analysts
+
+
+### Visualize Data
+
+```python
+
+from matplotlib.ticker import PercentFormatter
+ax = plt.gca()
+ax.yaxis.set_major_formatter(PercentFormatter(decimals=0))
+
+for i in range(5):
+    plt.text(11.2, df_plot.iloc[-1, i], df_plot.columns[i])
+
+plt.show()
+
+```
+### Results
+
+![Trending Top Skills For Data Analysts in India](Project/images/skills_trend_DA.png)
+*Bar graph showing the trending top skills for data analysts in India in 2023.*
+
+### Insights:
+- **SQL remains the dominant skill** for Data Analysts in India, consistently requested in roughly **50%–56%** of monthly job postings throughout 2023.
+- **Python and Excel hold steady in the second tier**, trading places around the **35%** mark across the year, with Python ending slightly higher in December (**37%** vs. **34%**).
+- **Power BI shows clear growth**, rising from **~16% in January to ~25% in December** and narrowing the gap with Tableau (**~28%**).
