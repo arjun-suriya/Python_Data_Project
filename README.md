@@ -91,9 +91,9 @@ plt.show()
 *Box plot showing the salary distribution for the top 6 Data jobs.*
 
 ### Insights:
-- **Data Engineers lead median pay (~$147.5K):** Both Data Engineers and Senior Data Engineers sit at the top of the pay scale in India, well ahead of Data Analysts (~$100K) and Software Engineers (~$79K).
+- **Data Engineers lead median pay (~$147.5K):** Both Data Engineers and Senior Data Engineers sit at the top of the pay scale in India, well ahead of Data Analysts ($100K) and Software Engineers ($79K).
 - **Machine Learning Engineers offer the highest earning ceiling:** Despite a median around ~$100K, ML Engineer salaries stretch past **$265K**, showing the widest pay range across roles.
-- **Data Analyst pay is compact and predictable:** Most Data Analyst salaries cluster tightly between **$75K and $111K** (median ~$100K), with occasional senior/specialized outliers reaching **~$175K**.
+- **Data Analyst pay is compact and predictable:** Most Data Analyst salaries cluster tightly between **$75K and $111K** (median ~$100K), with occasional senior/specialized outliers reaching **$175K**.
 
 ### Highest paid and most demanded skills for Data Analysts 
 
