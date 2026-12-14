@@ -1,1 +1,45 @@
-TODO: I will fill this later
+# The Analysis
+
+## 1. What are the most demanded skills for the top 3 most popular data roles?
+
+To find the most demanded skills for the top 3 most popular data roles. I filtered out those positions by which ones were the most popular, and got the top 5 skills for these top 3 roles. This query highlights the most popular job titles and their top skills, showing which skills I should pay attention to depending on the role I'm targeting.
+
+View my notebook with detailed steps here: [2_Skill_Demand.ipynb](Project\2_Skills_Demand.ipynb)
+
+### Visualize Data
+
+```python
+
+fig, ax = plt.subplots(3, 1)
+sns.set_theme(style='ticks')
+
+for i, job_title in enumerate(job_titles):
+    df_plot = df_skills_perc[df_skills_perc['job_title_short'] == job_title].head(5)
+    sns.barplot(data=df_plot, x='skill_percent', y='job_skills', ax=ax[i], hue='skill_count', palette='dark:b_r')
+    ax[i].set_title(job_title)
+    ax[i].set_ylabel('')
+    ax[i].set_xlabel('')
+    ax[i].legend().set_visible(False)
+    ax[i].set_xlim(0, 78)
+
+    for n, v in enumerate(df_plot['skill_percent']):
+        ax[i].text(v+1, n, f'{v:.0f}%', va='center')
+
+    if i != len(job_titles) - 1:
+        ax[i].set_xticks([])
+
+fig.suptitle('Percentage of top Skills in Job Postings', fontsize=15)
+plt.tight_layout(h_pad=0.5)
+plt.show()
+
+```
+
+### Results
+
+![Visualization of Top skills for Data Roles](Project\images\skills_demand.png)
+
+### Insights
+
+- **Python is a core, cross-functional skill**, ranking in the top two across all three roles—most prominently for **Data Scientists (70%)** and **Data Engineers (61%)**, while also appearing in **36%** of **Data Analyst** postings.
+- **SQL leads demand for Data Analysts (52%) and Data Engineers (68%)**, appearing in over half of job postings for both roles, while ranking second for **Data Scientists (48%)**.
+- **Specialized toolkits separate the roles**: **Data Engineers** rely heavily on big data and cloud technologies (**Spark at 38%, AWS at 37%, Azure at 36%**), whereas **Data Analysts** focus on business intelligence and spreadsheet tools (**Excel at 35%, Tableau at 27%, Power BI at 21%**), and **Data Scientists** lean toward statistical programming (**R at 33%**).
