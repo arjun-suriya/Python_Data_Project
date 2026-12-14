@@ -36,7 +36,7 @@ plt.show()
 
 ### Results
 
-![Visualization of Top skills for Data Roles](Project\images\skills_demand.png)
+![Visualization of Top skills for Data Roles](Project/images/skills_demand.png)
 
 ### Insights
 
